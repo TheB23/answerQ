@@ -40,6 +40,7 @@ spec:
           ports:
             - containerPort: 80
 
+<<<<<<< HEAD
           startupProbe:
             httpGet:
               path: /healthz
@@ -47,21 +48,33 @@ spec:
             periodSeconds: 5
             failureThreshold: 12
 
+=======
+>>>>>>> f7847457aeb61496dc3ab53247accdd14d164d76
           livenessProbe:
             httpGet:
               path: /healthz
               port: 80
+<<<<<<< HEAD
             periodSeconds: 12
+=======
+            initialDelaySeconds: 10
+            periodSeconds: 10
+>>>>>>> f7847457aeb61496dc3ab53247accdd14d164d76
 
           readinessProbe:
             httpGet:
               path: /healthz
               port: 80
+<<<<<<< HEAD
+=======
+            initialDelaySeconds: 5
+>>>>>>> f7847457aeb61496dc3ab53247accdd14d164d76
             periodSeconds: 5
 
           volumeMounts:
             - name: answer-storage
               mountPath: /data
+
       volumes:
         - name: answer-storage
           persistentVolumeClaim:
